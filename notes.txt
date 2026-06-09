@@ -1,0 +1,53 @@
+here are the syntaxes to write functions in java script :
+
+1. function add(a,b){
+    return a+b;
+}
+
+2. var add = function(a,b){
+    return a+b;
+}
+
+3. var add = (a,b) => {return a+b;}
+
+4. var add = (a,b) => a+b;
+
+var result = add(566,66);
+console.log(result);
+
+CALL BACK FUNCTIONS : in simple terms a function calling other function
+
+Methods to share data
+Now, in the world of web development, we need to deal with data.
+How data is sent and received between a client (like a web browser) and a server (built with Node.js).
+So there are lots of methods out there to send or receive data according to their needs.
+HTTP Methods
+GET
+POST
+PATCH
+DELETE
+GET
+Imagine you want to read a book on a library shelf.
+You don't change anything.
+
+(The rest of the GET section is cut off in the screenshot, so it isn't fully visible.)
+
+Simple Notes Version
+
+GET
+
+Used to retrieve/fetch data from a server.
+Does not modify data.
+
+POST
+
+Used to send new data to a server.
+Creates a new resource.
+
+PATCH
+
+Used to update part of existing data.
+
+DELETE
+
+Used to remove data from a server.
